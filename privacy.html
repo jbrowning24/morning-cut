@@ -3,14 +3,17 @@
 <title>Morning Cut privacy policy</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <h1>Privacy policy</h1>
-<p class="meta">Morning Cut. Last updated September 30, 2026.</p>
+<p class="meta">Morning Cut. Last updated December 23, 2026.</p>
 <p>Morning Cut is a personal tool used only by the person who built it. It is not offered to anyone else.</p>
 <h2>What it accesses</h2>
-<p>With its owner's permission, Morning Cut reads newsletters in the owner's Gmail inbox, sends one email a day to the owner's own address, and archives the newsletters it used. It does not delete email and does not read other people's accounts.</p>
+<p>With its owner's permission, Morning Cut reads email in the owner's Gmail account. It reads newsletters from senders the owner lists, a weekly email of the owner's Spotify queue, one other daily briefing that it checks its own coverage against, and the owner's replies to its past issues. It sends one email a day to the owner's own address, and a notice to the same address when a run fails. It archives the newsletters it used. It does not delete email and does not read other people's accounts.</p>
+<p>Morning Cut also saves an audio version of each day's issue to a private folder in the owner's Google Drive. It can reach only the Drive files it created, and it moves its own audio files to the trash after 14 days.</p>
 <h2>Where data goes</h2>
-<p>The program runs on the owner's computer, and its working files stay there. To sort and summarize the news, it sends newsletter and article text to two AI services: TypeSafe (Jev), which classifies each item, and Anthropic (Claude), which writes the briefing. Neither receives the owner's Gmail credentials.</p>
+<p>The program runs on GitHub Actions, in a private GitHub repository that belongs to the owner. GitHub holds the owner's Google access token as an encrypted secret. The repository keeps each run's working files, which include newsletter text, for 21 days.</p>
+<p>To sort and summarize the news, it sends newsletter and article text to two AI services. TypeSafe (Jev) classifies each item, and Anthropic (Claude) writes the briefing. Neither receives the owner's Google credentials.</p>
+<p>After the email is sent, Morning Cut posts a copy of the issue to the owner's private reading app, which is hosted on Vercel, and it reads the owner's saved articles from that app. It reads the owner's saved podcast episodes from Spotify. It transcribes podcast audio and records the audio version on the GitHub runner, with no outside speech service. It fetches articles, feeds, market prices and job listings from public websites, and those requests carry only the address of the page.</p>
 <h2>What it doesn't do</h2>
-<p>Morning Cut does not sell data, show ads, share data with anyone else, or run on a public server.</p>
+<p>Morning Cut does not sell data, show ads, or share data with anyone other than the services named on this page.</p>
 <h2>Google user data</h2>
 <p>Morning Cut's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Revoking access</h2>
