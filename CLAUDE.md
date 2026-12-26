@@ -24,3 +24,5 @@ The local folder is `morning-cut-site` and the GitHub repo is `jbrowning24/morni
 - Keep the two URLs stable. The policy carries Google's API Services User Data Policy statement, which a Google OAuth app requires, so treat the home page and `privacy.html` as linked from that app's consent screen. Renaming either file breaks those links.
 - Keep links relative (`style.css`, `privacy.html`), because Pages serves the site under the `/morning-cut/` path.
 - Keep the site plain. Add no scripts, trackers, fonts or frameworks.
+
+Read [GOALS.md](GOALS.md) before a scheduled or loop run. It holds this repo's goal, budget and stop condition.
